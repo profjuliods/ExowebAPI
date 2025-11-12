@@ -1,0 +1,20 @@
+[
+{
+"id": 1,
+"nomeDoProjeto": "Projeto A Obras BR",
+"area": "Construção Civil",
+"status": true
+},
+{
+"id": 2,
+"nomeDoProjeto": "Projeto B SENAI Fest",
+"area": "Eventos",
+"status": false
+},
+{
+"id": 3,
+"nomeDoProjeto": "Projeto C Hackathon Fest",
+"area": "Eventos",
+"status": true
+}
+]
